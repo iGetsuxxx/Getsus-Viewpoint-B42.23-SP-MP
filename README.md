@@ -12,6 +12,6 @@ Arquivos de configuração pré-ajustados para rodar a coleção **Project Viewp
 
 ## Arquivos Incluídos:
 
-* **`GetsusMewPointServerConf.ini`**: Lista de mods ativos, ordem de carregamento e configurações técnicas do servidor.
-* **`GetsusMewPointServerConf_SandboxVars.lua`**: Regras de sobrevivência, loot e ajustes finos do *Wandering Zombies* para evitar lag.
-* **`GetsusMewPointServerConf_spawnregions.lua`**: Pontos de nascimento configurados no mapa.
+- **`GetsusMewPointServerConf.ini`**: Lista de mods ativos, ordem de carregamento e configurações técnicas do servidor.
+- **`GetsusMewPointServerConf_SandboxVars.lua`**: Regras de sobrevivência, loot e ajustes finos do *Wandering Zombies* para evitar lag.
+- **`GetsusMewPointServerConf_spawnregions.lua`**: Pontos de nascimento configurados no mapa.
