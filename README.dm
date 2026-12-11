@@ -6,12 +6,9 @@ Arquivos de configuração pré-ajustados para rodar a coleção **Project Viewp
 
 ## Como Instalar:
 
-1. **Instale o ZombieBuddy (Obrigatório):** Baixe a última versão no [GitHub oficial do ZombieBuddy](https://github.com/zed-0xff/ZombieBuddy/releases), extraia e rode o instalador (`.exe`) que vem dentro para patchar o jogo.
-2. **Baixe as configs deste repositório:** Clique no botão verde **`<> Code`** ali em cima e depois em **`Download ZIP`** (e extraia a pasta).
-3. **Copie os arquivos do servidor:** Jogue os 3 arquivos (`.ini` e `.lua`) dentro da seguinte pasta do seu Windows:
+1. **Copie os arquivos do servidor:** Jogue os 3 arquivos (`.ini` e `.lua`) dentro da seguinte pasta do seu Windows:
    `C:\Users\SEU_USUARIO\Zomboid\Server`
-4. **Inicie o servidor:** Abra o Project Zomboid, vá em **Hospedar**, selecione o perfil **`servertest`** *(ou o nome do arquivo `.ini` baixado)* e clique em **Iniciar**.
-   *(Na primeira vez que abrir o mapa com o Viewpoint, a tela pode congelar por 1 a 3 minutos compilando shaders — é normal, não feche o jogo).*
+2. **Inicie o servidor:** Abra o Project Zomboid, vá em **Hospedar**, selecione o perfil **`GetsusMewPointServerConf`** *(ou o nome do arquivo `.ini` baixado)* e clique em **Iniciar**.
 
 ## Arquivos Incluídos:
 
